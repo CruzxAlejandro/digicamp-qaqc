@@ -144,7 +144,7 @@ export default function App() {
           </div>
 
           {/* ── Day 2 ── */}
-          <div className="bg-white rounded-2xl mb-12.5 lg:mb-0 order-3 lg:order-2 p-6 shadow-2xl flex flex-col gap-5">
+          <div className="bg-white rounded-2xl mb-12.5 lg:mb-0 hide-me order-3 lg:order-2 p-6 shadow-2xl flex flex-col gap-5">
             <div>
               <p
                 className="font-bold text-lg mb-0.5"
